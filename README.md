@@ -4,6 +4,10 @@ A phone app for structural fumigation measurements. The inspector measures each 
 
 **Try it:** [fumigation.buildwithanthony.com](https://fumigation.buildwithanthony.com) (open it on a phone, or tap "Try a sample job")
 
+**Walkthrough (1:42, narrated):** [watch the video](https://github.com/TonyTech404/fumicalc/releases/download/v1.0.0/fumicalc-walkthrough.mp4)
+
+[![FumiCalc walkthrough video](docs/video-poster.jpg)](https://github.com/TonyTech404/fumicalc/releases/download/v1.0.0/fumicalc-walkthrough.mp4)
+
 This is a demo. Addresses and property records are made up, and the aerial footprint is simulated. No login, and nothing leaves the device.
 
 ## Screenshots
