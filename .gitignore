@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.wrangler/
+
+# Agent notes that next dev writes
+AGENTS.md
+CLAUDE.md
